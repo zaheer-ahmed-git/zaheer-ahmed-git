@@ -2,13 +2,15 @@
 
 # Zaheer Ahmed
 
-**Generative AI / ML Engineer · Full-Stack Developer**
+**AI Engineer: LLM, RAG & Agentic AI | Explainable AI research | M2 EILCO/ULCO**
 
 Calais, France 
 
 </div>
 
 I build LLM-powered applications and the backend services around them: multi-agent systems, retrieval pipelines (RAG), and cloud-ready APIs.
+
+Looking for a 6-month internship from February 2027: AI engineer, LLM / RAG / agentic AI, or research engineer in LLM, XAI or NLP.
 
 ## Featured projects
 
